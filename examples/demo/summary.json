@@ -1,0 +1,11 @@
+{
+  "mode": "local-browser-demo",
+  "observed_rows": 8,
+  "exported_items": 7,
+  "exact_duplicates": 1,
+  "conflicting_ids": [],
+  "rejected_rows": 0,
+  "stop_reason": "recipe_completed",
+  "completeness": "not_established",
+  "csv_policy": "Formula-like display values are prefixed with an apostrophe; items.json retains originals."
+}

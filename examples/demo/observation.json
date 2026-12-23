@@ -1,0 +1,14 @@
+{
+  "mode": "local-browser-demo",
+  "source_url": "http://127.0.0.1:53092/",
+  "captured_at": "2026-12-23T08:13:56.624Z",
+  "status": "completed",
+  "success": true,
+  "http_status": 200,
+  "truncated": false,
+  "configured_steps": 3,
+  "completed_steps": 3,
+  "stop_reason": "recipe_completed",
+  "button_disabled": true,
+  "completeness": "not_established"
+}

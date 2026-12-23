@@ -1,0 +1,37 @@
+[
+  {
+    "id": "001",
+    "title": "Frost Notebook",
+    "url": "http://127.0.0.1:53092/products/001"
+  },
+  {
+    "id": "002",
+    "title": "Slate Folder",
+    "url": "http://127.0.0.1:53092/products/002"
+  },
+  {
+    "id": "003",
+    "title": "Cedar Pencil",
+    "url": "http://127.0.0.1:53092/products/003"
+  },
+  {
+    "id": "004",
+    "title": "Harbor Marker",
+    "url": "http://127.0.0.1:53092/products/004"
+  },
+  {
+    "id": "005",
+    "title": "=Sample formula-like label",
+    "url": "http://127.0.0.1:53092/products/005"
+  },
+  {
+    "id": "006",
+    "title": "Moss Binder",
+    "url": "http://127.0.0.1:53092/products/006"
+  },
+  {
+    "id": "007",
+    "title": "Dune Eraser",
+    "url": "http://127.0.0.1:53092/products/007"
+  }
+]

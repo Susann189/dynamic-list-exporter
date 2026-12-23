@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fictional Northline Catalog</title>
+<style>body{font:18px system-ui;max-width:800px;margin:40px auto;padding:20px;background:#f5f7fb;color:#203046}li{padding:12px;background:white;margin:8px 0}button{font:inherit;padding:10px 18px}</style></head>
+<body><h1>Fictional Northline Catalog</h1><p>Original local demo. These are sample product names, not a real store.</p>
+<ul id="items" data-count="0"></ul><button id="load-more">Load more</button><p id="state" role="status"></p>
+<script>
+const records = [
+  ['001','Frost Notebook'],['002','Slate Folder'],['003','Cedar Pencil'],['004','Harbor Marker'],
+  ['004','Harbor Marker'],['005','=Sample formula-like label'],['006','Moss Binder'],['007','Dune Eraser']
+];
+let loaded = 0;
+const list = document.querySelector('#items');
+const button = document.querySelector('#load-more');
+function appendBatch() {
+  for (const [id,title] of records.slice(loaded, loaded+2)) {
+    const item = document.createElement('li'); item.className='product'; item.dataset.id=id;
+    const link = document.createElement('a'); link.className='name'; link.href='/products/'+id; link.textContent=title;
+    item.append(link); list.append(item);
+  }
+  loaded = Math.min(loaded+2, records.length); list.dataset.count=String(loaded);
+  button.disabled = loaded === records.length;
+  document.querySelector('#state').textContent = loaded+' fixture rows loaded';
+}
+button.addEventListener('click', () => { button.disabled=true; setTimeout(() => { appendBatch(); }, 80); });
+appendBatch();
+</script></body></html>

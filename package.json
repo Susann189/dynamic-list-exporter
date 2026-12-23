@@ -1,0 +1,10 @@
+{
+  "name": "dynamic-list-exporter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Run the original dynamic-list fixture in local Chromium and export its observed rows.",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": { "demo": "node demo.mjs --out runs/demo" },
+  "dependencies": { "playwright-core": "1.62.1" }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "dynamic-list-exporter",
+  "description": "Export a bounded dynamic list to CSV and JSON with explicit item identities, duplicate checks, stop reasons and a real local browser demo.",
+  "topics": [
+    "web-scraping",
+    "dynamic-content",
+    "csv",
+    "playwright",
+    "python"
+  ]
+}

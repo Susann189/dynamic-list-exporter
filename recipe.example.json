@@ -1,0 +1,9 @@
+{
+  "url": "https://example.com/",
+  "ready_selector": "#items[data-count='2']",
+  "steps": [
+    { "click": "#load-more", "wait_for": "#items[data-count='4']" },
+    { "click": "#load-more", "wait_for": "#items[data-count='6']" },
+    { "click": "#load-more", "wait_for": "#items[data-count='8']" }
+  ]
+}
